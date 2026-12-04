@@ -1,9 +1,9 @@
 {
   "counts": {
-    "all_ip_entries": 37933,
+    "all_ip_entries": 37965,
     "domains": 163,
-    "ipv4_entries": 19102,
-    "ipv6_entries": 18831,
+    "ipv4_entries": 19116,
+    "ipv6_entries": 18849,
     "services": 24
   },
   "dns_resolution": {
@@ -11,7 +11,7 @@
     "unresolved_domain_count": 36,
     "warning": "DNS-derived IPs can be GeoDNS/CDN answers and may change. They are not authoritative service-owned prefixes."
   },
-  "generated_at": "2026-12-03T02:34:12+00:00",
+  "generated_at": "2026-12-04T04:29:45+00:00",
   "generator": "scripts/build_aliases.py",
   "global_warnings": [
     "DNS-resolved addresses may be shared by unrelated services and can vary by resolver, geography and time.",
@@ -100,8 +100,8 @@
       "category": "social",
       "counts": {
         "domains": 10,
-        "ip_entries": 1373,
-        "ipv4": 588,
+        "ip_entries": 1372,
+        "ipv4": 587,
         "ipv6": 785
       },
       "dns_unresolved_domains": [
@@ -149,9 +149,9 @@
       "category": "ai",
       "counts": {
         "domains": 13,
-        "ip_entries": 75,
+        "ip_entries": 82,
         "ipv4": 41,
-        "ipv6": 34
+        "ipv6": 41
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -178,8 +178,8 @@
       "counts": {
         "domains": 4,
         "ip_entries": 1370,
-        "ipv4": 587,
-        "ipv6": 783
+        "ipv4": 586,
+        "ipv6": 784
       },
       "dns_unresolved_domains": [
         "cdninstagram.com"
@@ -225,9 +225,9 @@
       "category": "social",
       "counts": {
         "domains": 22,
-        "ip_entries": 1387,
-        "ipv4": 596,
-        "ipv6": 791
+        "ip_entries": 1384,
+        "ipv4": 592,
+        "ipv6": 792
       },
       "dns_unresolved_domains": [
         "cdninstagram.com",
@@ -395,8 +395,8 @@
       "category": "social",
       "counts": {
         "domains": 13,
-        "ip_entries": 11,
-        "ipv4": 11,
+        "ip_entries": 12,
+        "ipv4": 12,
         "ipv6": 0
       },
       "dns_unresolved_domains": [
@@ -455,9 +455,9 @@
       "category": "social",
       "counts": {
         "domains": 4,
-        "ip_entries": 1370,
-        "ipv4": 587,
-        "ipv6": 783
+        "ip_entries": 1367,
+        "ipv4": 585,
+        "ipv6": 782
       },
       "dns_unresolved_domains": [
         "whatsapp.biz"
@@ -487,9 +487,9 @@
       "category": "media",
       "counts": {
         "domains": 20,
-        "ip_entries": 36294,
-        "ipv4": 18354,
-        "ipv6": 17940
+        "ip_entries": 36327,
+        "ipv4": 18371,
+        "ipv6": 17956
       },
       "dns_unresolved_domains": [
         "ggpht.com",
@@ -506,22 +506,22 @@
       },
       "sources": [
         {
-          "accepted": 17780,
+          "accepted": 17796,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv4.txt"
         },
         {
-          "accepted": 571,
+          "accepted": 572,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/cidr4.txt"
         },
         {
-          "accepted": 17174,
+          "accepted": 17189,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv6.txt"
         },
         {
-          "accepted": 763,
+          "accepted": 764,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/cidr6.txt"
         },
