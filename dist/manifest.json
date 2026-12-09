@@ -1,9 +1,9 @@
 {
   "counts": {
-    "all_ip_entries": 38102,
+    "all_ip_entries": 38112,
     "domains": 163,
-    "ipv4_entries": 19190,
-    "ipv6_entries": 18912,
+    "ipv4_entries": 19197,
+    "ipv6_entries": 18915,
     "services": 24
   },
   "dns_resolution": {
@@ -11,7 +11,7 @@
     "unresolved_domain_count": 36,
     "warning": "DNS-derived IPs can be GeoDNS/CDN answers and may change. They are not authoritative service-owned prefixes."
   },
-  "generated_at": "2026-12-08T14:36:58+00:00",
+  "generated_at": "2026-12-09T16:56:23+00:00",
   "generator": "scripts/build_aliases.py",
   "global_warnings": [
     "DNS-resolved addresses may be shared by unrelated services and can vary by resolver, geography and time.",
@@ -100,9 +100,9 @@
       "category": "social",
       "counts": {
         "domains": 10,
-        "ip_entries": 1375,
-        "ipv4": 589,
-        "ipv6": 786
+        "ip_entries": 1378,
+        "ipv4": 591,
+        "ipv6": 787
       },
       "dns_unresolved_domains": [
         "facebook.net",
@@ -118,12 +118,12 @@
       },
       "sources": [
         {
-          "accepted": 585,
+          "accepted": 586,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/lord-alfred/ipranges/main/facebook/ipv4.txt"
         },
         {
-          "accepted": 782,
+          "accepted": 783,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/lord-alfred/ipranges/main/facebook/ipv6.txt"
         }
@@ -149,9 +149,9 @@
       "category": "ai",
       "counts": {
         "domains": 13,
-        "ip_entries": 80,
-        "ipv4": 46,
-        "ipv6": 34
+        "ip_entries": 88,
+        "ipv4": 51,
+        "ipv6": 37
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -177,9 +177,9 @@
       "category": "social",
       "counts": {
         "domains": 4,
-        "ip_entries": 1371,
+        "ip_entries": 1372,
         "ipv4": 587,
-        "ipv6": 784
+        "ipv6": 785
       },
       "dns_unresolved_domains": [
         "cdninstagram.com"
@@ -194,12 +194,12 @@
       },
       "sources": [
         {
-          "accepted": 585,
+          "accepted": 586,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/lord-alfred/ipranges/main/facebook/ipv4.txt"
         },
         {
-          "accepted": 782,
+          "accepted": 783,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/lord-alfred/ipranges/main/facebook/ipv6.txt"
         }
@@ -225,8 +225,8 @@
       "category": "social",
       "counts": {
         "domains": 22,
-        "ip_entries": 1390,
-        "ipv4": 597,
+        "ip_entries": 1388,
+        "ipv4": 595,
         "ipv6": 793
       },
       "dns_unresolved_domains": [
@@ -245,12 +245,12 @@
       },
       "sources": [
         {
-          "accepted": 585,
+          "accepted": 586,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/lord-alfred/ipranges/main/facebook/ipv4.txt"
         },
         {
-          "accepted": 782,
+          "accepted": 783,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/lord-alfred/ipranges/main/facebook/ipv6.txt"
         }
@@ -365,9 +365,9 @@
       "category": "social",
       "counts": {
         "domains": 2,
-        "ip_entries": 1371,
-        "ipv4": 587,
-        "ipv6": 784
+        "ip_entries": 1373,
+        "ipv4": 588,
+        "ipv6": 785
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -380,12 +380,12 @@
       },
       "sources": [
         {
-          "accepted": 585,
+          "accepted": 586,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/lord-alfred/ipranges/main/facebook/ipv4.txt"
         },
         {
-          "accepted": 782,
+          "accepted": 783,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/lord-alfred/ipranges/main/facebook/ipv6.txt"
         }
@@ -395,8 +395,8 @@
       "category": "social",
       "counts": {
         "domains": 13,
-        "ip_entries": 13,
-        "ipv4": 13,
+        "ip_entries": 17,
+        "ipv4": 17,
         "ipv6": 0
       },
       "dns_unresolved_domains": [
@@ -455,8 +455,8 @@
       "category": "social",
       "counts": {
         "domains": 4,
-        "ip_entries": 1372,
-        "ipv4": 588,
+        "ip_entries": 1371,
+        "ipv4": 587,
         "ipv6": 784
       },
       "dns_unresolved_domains": [
@@ -472,12 +472,12 @@
       },
       "sources": [
         {
-          "accepted": 585,
+          "accepted": 586,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/lord-alfred/ipranges/main/facebook/ipv4.txt"
         },
         {
-          "accepted": 782,
+          "accepted": 783,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/lord-alfred/ipranges/main/facebook/ipv6.txt"
         }
@@ -487,9 +487,9 @@
       "category": "media",
       "counts": {
         "domains": 20,
-        "ip_entries": 36457,
-        "ipv4": 18438,
-        "ipv6": 18019
+        "ip_entries": 36467,
+        "ipv4": 18444,
+        "ipv6": 18023
       },
       "dns_unresolved_domains": [
         "ggpht.com",
@@ -506,7 +506,7 @@
       },
       "sources": [
         {
-          "accepted": 17863,
+          "accepted": 17869,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv4.txt"
         },
@@ -516,7 +516,7 @@
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/cidr4.txt"
         },
         {
-          "accepted": 17250,
+          "accepted": 17254,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv6.txt"
         },
