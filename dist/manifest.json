@@ -1,17 +1,17 @@
 {
   "counts": {
-    "all_ip_entries": 38227,
+    "all_ip_entries": 38439,
     "domains": 163,
-    "ipv4_entries": 19244,
-    "ipv6_entries": 18983,
+    "ipv4_entries": 19351,
+    "ipv6_entries": 19088,
     "services": 24
   },
   "dns_resolution": {
     "resolver": "GitHub Actions runner system resolver",
-    "unresolved_domain_count": 36,
+    "unresolved_domain_count": 37,
     "warning": "DNS-derived IPs can be GeoDNS/CDN answers and may change. They are not authoritative service-owned prefixes."
   },
-  "generated_at": "2026-12-15T23:22:13+00:00",
+  "generated_at": "2026-12-16T14:31:52+00:00",
   "generator": "scripts/build_aliases.py",
   "global_warnings": [
     "DNS-resolved addresses may be shared by unrelated services and can vary by resolver, geography and time.",
@@ -55,9 +55,9 @@
       "category": "design",
       "counts": {
         "domains": 6,
-        "ip_entries": 19,
-        "ipv4": 9,
-        "ipv6": 10
+        "ip_entries": 11,
+        "ipv4": 6,
+        "ipv6": 5
       },
       "dns_unresolved_domains": [
         "canva-apps.com",
@@ -100,9 +100,9 @@
       "category": "social",
       "counts": {
         "domains": 10,
-        "ip_entries": 1379,
-        "ipv4": 591,
-        "ipv6": 788
+        "ip_entries": 1383,
+        "ipv4": 593,
+        "ipv6": 790
       },
       "dns_unresolved_domains": [
         "facebook.net",
@@ -149,9 +149,9 @@
       "category": "ai",
       "counts": {
         "domains": 13,
-        "ip_entries": 82,
-        "ipv4": 41,
-        "ipv6": 41
+        "ip_entries": 70,
+        "ipv4": 35,
+        "ipv6": 35
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -177,9 +177,9 @@
       "category": "social",
       "counts": {
         "domains": 4,
-        "ip_entries": 1377,
+        "ip_entries": 1378,
         "ipv4": 590,
-        "ipv6": 787
+        "ipv6": 788
       },
       "dns_unresolved_domains": [
         "cdninstagram.com"
@@ -225,9 +225,9 @@
       "category": "social",
       "counts": {
         "domains": 22,
-        "ip_entries": 1387,
-        "ipv4": 595,
-        "ipv6": 792
+        "ip_entries": 1395,
+        "ipv4": 599,
+        "ipv6": 796
       },
       "dns_unresolved_domains": [
         "cdninstagram.com",
@@ -365,8 +365,8 @@
       "category": "social",
       "counts": {
         "domains": 2,
-        "ip_entries": 1377,
-        "ipv4": 590,
+        "ip_entries": 1378,
+        "ipv4": 591,
         "ipv6": 787
       },
       "dns_unresolved_domains": [],
@@ -395,8 +395,8 @@
       "category": "social",
       "counts": {
         "domains": 13,
-        "ip_entries": 11,
-        "ipv4": 11,
+        "ip_entries": 12,
+        "ipv4": 12,
         "ipv6": 0
       },
       "dns_unresolved_domains": [
@@ -421,11 +421,12 @@
       "category": "other",
       "counts": {
         "domains": 8,
-        "ip_entries": 19,
-        "ipv4": 11,
+        "ip_entries": 17,
+        "ipv4": 9,
         "ipv6": 8
       },
       "dns_unresolved_domains": [
+        "rarbg.to",
         "torrentgalaxy.to",
         "yts.mx"
       ],
@@ -455,9 +456,9 @@
       "category": "social",
       "counts": {
         "domains": 4,
-        "ip_entries": 1377,
-        "ipv4": 590,
-        "ipv6": 787
+        "ip_entries": 1379,
+        "ipv4": 591,
+        "ipv6": 788
       },
       "dns_unresolved_domains": [
         "whatsapp.biz"
@@ -487,9 +488,9 @@
       "category": "media",
       "counts": {
         "domains": 20,
-        "ip_entries": 36588,
-        "ipv4": 18497,
-        "ipv6": 18091
+        "ip_entries": 36801,
+        "ipv4": 18604,
+        "ipv6": 18197
       },
       "dns_unresolved_domains": [
         "ggpht.com",
@@ -506,7 +507,7 @@
       },
       "sources": [
         {
-          "accepted": 17921,
+          "accepted": 18028,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv4.txt"
         },
@@ -516,12 +517,12 @@
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/cidr4.txt"
         },
         {
-          "accepted": 17321,
+          "accepted": 17426,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv6.txt"
         },
         {
-          "accepted": 767,
+          "accepted": 768,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/cidr6.txt"
         },
