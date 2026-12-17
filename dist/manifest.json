@@ -1,17 +1,17 @@
 {
   "counts": {
-    "all_ip_entries": 38439,
+    "all_ip_entries": 38563,
     "domains": 163,
-    "ipv4_entries": 19351,
-    "ipv6_entries": 19088,
+    "ipv4_entries": 19404,
+    "ipv6_entries": 19159,
     "services": 24
   },
   "dns_resolution": {
     "resolver": "GitHub Actions runner system resolver",
-    "unresolved_domain_count": 37,
+    "unresolved_domain_count": 36,
     "warning": "DNS-derived IPs can be GeoDNS/CDN answers and may change. They are not authoritative service-owned prefixes."
   },
-  "generated_at": "2026-12-16T14:31:52+00:00",
+  "generated_at": "2026-12-17T09:59:44+00:00",
   "generator": "scripts/build_aliases.py",
   "global_warnings": [
     "DNS-resolved addresses may be shared by unrelated services and can vary by resolver, geography and time.",
@@ -100,9 +100,9 @@
       "category": "social",
       "counts": {
         "domains": 10,
-        "ip_entries": 1383,
-        "ipv4": 593,
-        "ipv6": 790
+        "ip_entries": 1381,
+        "ipv4": 592,
+        "ipv6": 789
       },
       "dns_unresolved_domains": [
         "facebook.net",
@@ -150,8 +150,8 @@
       "counts": {
         "domains": 13,
         "ip_entries": 70,
-        "ipv4": 35,
-        "ipv6": 35
+        "ipv4": 36,
+        "ipv6": 34
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -421,12 +421,11 @@
       "category": "other",
       "counts": {
         "domains": 8,
-        "ip_entries": 17,
-        "ipv4": 9,
+        "ip_entries": 19,
+        "ipv4": 11,
         "ipv6": 8
       },
       "dns_unresolved_domains": [
-        "rarbg.to",
         "torrentgalaxy.to",
         "yts.mx"
       ],
@@ -488,9 +487,9 @@
       "category": "media",
       "counts": {
         "domains": 20,
-        "ip_entries": 36801,
-        "ipv4": 18604,
-        "ipv6": 18197
+        "ip_entries": 36923,
+        "ipv4": 18655,
+        "ipv6": 18268
       },
       "dns_unresolved_domains": [
         "ggpht.com",
@@ -507,7 +506,7 @@
       },
       "sources": [
         {
-          "accepted": 18028,
+          "accepted": 18079,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv4.txt"
         },
@@ -517,12 +516,12 @@
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/cidr4.txt"
         },
         {
-          "accepted": 17426,
+          "accepted": 17495,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv6.txt"
         },
         {
-          "accepted": 768,
+          "accepted": 770,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/cidr6.txt"
         },
