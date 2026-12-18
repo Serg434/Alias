@@ -1,9 +1,9 @@
 {
   "counts": {
-    "all_ip_entries": 38563,
+    "all_ip_entries": 38724,
     "domains": 163,
-    "ipv4_entries": 19404,
-    "ipv6_entries": 19159,
+    "ipv4_entries": 19483,
+    "ipv6_entries": 19241,
     "services": 24
   },
   "dns_resolution": {
@@ -11,7 +11,7 @@
     "unresolved_domain_count": 36,
     "warning": "DNS-derived IPs can be GeoDNS/CDN answers and may change. They are not authoritative service-owned prefixes."
   },
-  "generated_at": "2026-12-17T09:59:44+00:00",
+  "generated_at": "2026-12-18T09:47:08+00:00",
   "generator": "scripts/build_aliases.py",
   "global_warnings": [
     "DNS-resolved addresses may be shared by unrelated services and can vary by resolver, geography and time.",
@@ -100,9 +100,9 @@
       "category": "social",
       "counts": {
         "domains": 10,
-        "ip_entries": 1381,
+        "ip_entries": 1380,
         "ipv4": 592,
-        "ipv6": 789
+        "ipv6": 788
       },
       "dns_unresolved_domains": [
         "facebook.net",
@@ -150,8 +150,8 @@
       "counts": {
         "domains": 13,
         "ip_entries": 70,
-        "ipv4": 36,
-        "ipv6": 34
+        "ipv4": 35,
+        "ipv6": 35
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -225,9 +225,9 @@
       "category": "social",
       "counts": {
         "domains": 22,
-        "ip_entries": 1395,
-        "ipv4": 599,
-        "ipv6": 796
+        "ip_entries": 1393,
+        "ipv4": 598,
+        "ipv6": 795
       },
       "dns_unresolved_domains": [
         "cdninstagram.com",
@@ -366,8 +366,8 @@
       "counts": {
         "domains": 2,
         "ip_entries": 1378,
-        "ipv4": 591,
-        "ipv6": 787
+        "ipv4": 590,
+        "ipv6": 788
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -487,9 +487,9 @@
       "category": "media",
       "counts": {
         "domains": 20,
-        "ip_entries": 36923,
-        "ipv4": 18655,
-        "ipv6": 18268
+        "ip_entries": 37086,
+        "ipv4": 18735,
+        "ipv6": 18351
       },
       "dns_unresolved_domains": [
         "ggpht.com",
@@ -506,7 +506,7 @@
       },
       "sources": [
         {
-          "accepted": 18079,
+          "accepted": 18159,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv4.txt"
         },
@@ -516,7 +516,7 @@
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/cidr4.txt"
         },
         {
-          "accepted": 17495,
+          "accepted": 17579,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv6.txt"
         },
