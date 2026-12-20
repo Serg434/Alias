@@ -1,9 +1,9 @@
 {
   "counts": {
-    "all_ip_entries": 38768,
+    "all_ip_entries": 38802,
     "domains": 163,
-    "ipv4_entries": 19504,
-    "ipv6_entries": 19264,
+    "ipv4_entries": 19522,
+    "ipv6_entries": 19280,
     "services": 24
   },
   "dns_resolution": {
@@ -11,7 +11,7 @@
     "unresolved_domain_count": 36,
     "warning": "DNS-derived IPs can be GeoDNS/CDN answers and may change. They are not authoritative service-owned prefixes."
   },
-  "generated_at": "2026-12-19T09:22:12+00:00",
+  "generated_at": "2026-12-20T09:30:34+00:00",
   "generator": "scripts/build_aliases.py",
   "global_warnings": [
     "DNS-resolved addresses may be shared by unrelated services and can vary by resolver, geography and time.",
@@ -149,9 +149,9 @@
       "category": "ai",
       "counts": {
         "domains": 13,
-        "ip_entries": 68,
-        "ipv4": 34,
-        "ipv6": 34
+        "ip_entries": 71,
+        "ipv4": 36,
+        "ipv6": 35
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -395,8 +395,8 @@
       "category": "social",
       "counts": {
         "domains": 13,
-        "ip_entries": 16,
-        "ipv4": 16,
+        "ip_entries": 11,
+        "ipv4": 11,
         "ipv6": 0
       },
       "dns_unresolved_domains": [
@@ -487,9 +487,9 @@
       "category": "media",
       "counts": {
         "domains": 20,
-        "ip_entries": 37130,
-        "ipv4": 18754,
-        "ipv6": 18376
+        "ip_entries": 37169,
+        "ipv4": 18777,
+        "ipv6": 18392
       },
       "dns_unresolved_domains": [
         "ggpht.com",
@@ -506,7 +506,7 @@
       },
       "sources": [
         {
-          "accepted": 18178,
+          "accepted": 18201,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv4.txt"
         },
@@ -516,7 +516,7 @@
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/cidr4.txt"
         },
         {
-          "accepted": 17602,
+          "accepted": 17618,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv6.txt"
         },
