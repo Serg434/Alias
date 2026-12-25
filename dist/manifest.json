@@ -1,9 +1,9 @@
 {
   "counts": {
-    "all_ip_entries": 38858,
+    "all_ip_entries": 38871,
     "domains": 163,
-    "ipv4_entries": 19554,
-    "ipv6_entries": 19304,
+    "ipv4_entries": 19557,
+    "ipv6_entries": 19314,
     "services": 24
   },
   "dns_resolution": {
@@ -11,7 +11,7 @@
     "unresolved_domain_count": 36,
     "warning": "DNS-derived IPs can be GeoDNS/CDN answers and may change. They are not authoritative service-owned prefixes."
   },
-  "generated_at": "2026-12-24T10:35:35+00:00",
+  "generated_at": "2026-12-25T10:44:12+00:00",
   "generator": "scripts/build_aliases.py",
   "global_warnings": [
     "DNS-resolved addresses may be shared by unrelated services and can vary by resolver, geography and time.",
@@ -100,9 +100,9 @@
       "category": "social",
       "counts": {
         "domains": 10,
-        "ip_entries": 1386,
-        "ipv4": 594,
-        "ipv6": 792
+        "ip_entries": 1388,
+        "ipv4": 595,
+        "ipv6": 793
       },
       "dns_unresolved_domains": [
         "facebook.net",
@@ -149,9 +149,9 @@
       "category": "ai",
       "counts": {
         "domains": 13,
-        "ip_entries": 71,
-        "ipv4": 36,
-        "ipv6": 35
+        "ip_entries": 78,
+        "ipv4": 38,
+        "ipv6": 40
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -177,9 +177,9 @@
       "category": "social",
       "counts": {
         "domains": 4,
-        "ip_entries": 1382,
+        "ip_entries": 1383,
         "ipv4": 593,
-        "ipv6": 789
+        "ipv6": 790
       },
       "dns_unresolved_domains": [
         "cdninstagram.com"
@@ -225,9 +225,9 @@
       "category": "social",
       "counts": {
         "domains": 22,
-        "ip_entries": 1397,
+        "ip_entries": 1401,
         "ipv4": 601,
-        "ipv6": 796
+        "ipv6": 800
       },
       "dns_unresolved_domains": [
         "cdninstagram.com",
@@ -365,9 +365,9 @@
       "category": "social",
       "counts": {
         "domains": 2,
-        "ip_entries": 1382,
+        "ip_entries": 1383,
         "ipv4": 593,
-        "ipv6": 789
+        "ipv6": 790
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -395,8 +395,8 @@
       "category": "social",
       "counts": {
         "domains": 13,
-        "ip_entries": 14,
-        "ipv4": 14,
+        "ip_entries": 16,
+        "ipv4": 16,
         "ipv6": 0
       },
       "dns_unresolved_domains": [
@@ -456,8 +456,8 @@
       "counts": {
         "domains": 4,
         "ip_entries": 1382,
-        "ipv4": 593,
-        "ipv6": 789
+        "ipv4": 592,
+        "ipv6": 790
       },
       "dns_unresolved_domains": [
         "whatsapp.biz"
@@ -487,9 +487,9 @@
       "category": "media",
       "counts": {
         "domains": 20,
-        "ip_entries": 37215,
-        "ipv4": 18802,
-        "ipv6": 18413
+        "ip_entries": 37222,
+        "ipv4": 18803,
+        "ipv6": 18419
       },
       "dns_unresolved_domains": [
         "ggpht.com",
@@ -506,7 +506,7 @@
       },
       "sources": [
         {
-          "accepted": 18226,
+          "accepted": 18228,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv4.txt"
         },
@@ -516,7 +516,7 @@
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/cidr4.txt"
         },
         {
-          "accepted": 17639,
+          "accepted": 17645,
           "rejected": 0,
           "url": "https://raw.githubusercontent.com/touhidurrr/iplist-youtube/main/lists/ipv6.txt"
         },
