@@ -1,9 +1,9 @@
 {
   "counts": {
-    "all_ip_entries": 38871,
+    "all_ip_entries": 38875,
     "domains": 163,
-    "ipv4_entries": 19557,
-    "ipv6_entries": 19314,
+    "ipv4_entries": 19559,
+    "ipv6_entries": 19316,
     "services": 24
   },
   "dns_resolution": {
@@ -11,7 +11,7 @@
     "unresolved_domain_count": 36,
     "warning": "DNS-derived IPs can be GeoDNS/CDN answers and may change. They are not authoritative service-owned prefixes."
   },
-  "generated_at": "2026-12-29T11:14:12+00:00",
+  "generated_at": "2026-12-30T10:53:41+00:00",
   "generator": "scripts/build_aliases.py",
   "global_warnings": [
     "DNS-resolved addresses may be shared by unrelated services and can vary by resolver, geography and time.",
@@ -100,8 +100,8 @@
       "category": "social",
       "counts": {
         "domains": 10,
-        "ip_entries": 1383,
-        "ipv4": 593,
+        "ip_entries": 1386,
+        "ipv4": 596,
         "ipv6": 790
       },
       "dns_unresolved_domains": [
@@ -149,9 +149,9 @@
       "category": "ai",
       "counts": {
         "domains": 13,
-        "ip_entries": 71,
-        "ipv4": 36,
-        "ipv6": 35
+        "ip_entries": 82,
+        "ipv4": 45,
+        "ipv6": 37
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -177,9 +177,9 @@
       "category": "social",
       "counts": {
         "domains": 4,
-        "ip_entries": 1381,
-        "ipv4": 592,
-        "ipv6": 789
+        "ip_entries": 1383,
+        "ipv4": 593,
+        "ipv6": 790
       },
       "dns_unresolved_domains": [
         "cdninstagram.com"
@@ -225,9 +225,9 @@
       "category": "social",
       "counts": {
         "domains": 22,
-        "ip_entries": 1391,
-        "ipv4": 597,
-        "ipv6": 794
+        "ip_entries": 1399,
+        "ipv4": 603,
+        "ipv6": 796
       },
       "dns_unresolved_domains": [
         "cdninstagram.com",
@@ -365,9 +365,9 @@
       "category": "social",
       "counts": {
         "domains": 2,
-        "ip_entries": 1381,
-        "ipv4": 592,
-        "ipv6": 789
+        "ip_entries": 1383,
+        "ipv4": 593,
+        "ipv6": 790
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -395,8 +395,8 @@
       "category": "social",
       "counts": {
         "domains": 13,
-        "ip_entries": 17,
-        "ipv4": 17,
+        "ip_entries": 12,
+        "ipv4": 12,
         "ipv6": 0
       },
       "dns_unresolved_domains": [
@@ -455,8 +455,8 @@
       "category": "social",
       "counts": {
         "domains": 4,
-        "ip_entries": 1381,
-        "ipv4": 592,
+        "ip_entries": 1382,
+        "ipv4": 593,
         "ipv6": 789
       },
       "dns_unresolved_domains": [
@@ -487,8 +487,8 @@
       "category": "media",
       "counts": {
         "domains": 20,
-        "ip_entries": 37231,
-        "ipv4": 18806,
+        "ip_entries": 37232,
+        "ipv4": 18807,
         "ipv6": 18425
       },
       "dns_unresolved_domains": [
