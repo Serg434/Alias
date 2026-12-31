@@ -1,9 +1,9 @@
 {
   "counts": {
-    "all_ip_entries": 38875,
+    "all_ip_entries": 38879,
     "domains": 163,
-    "ipv4_entries": 19559,
-    "ipv6_entries": 19316,
+    "ipv4_entries": 19560,
+    "ipv6_entries": 19319,
     "services": 24
   },
   "dns_resolution": {
@@ -11,7 +11,7 @@
     "unresolved_domain_count": 36,
     "warning": "DNS-derived IPs can be GeoDNS/CDN answers and may change. They are not authoritative service-owned prefixes."
   },
-  "generated_at": "2026-12-30T10:53:41+00:00",
+  "generated_at": "2026-12-31T11:11:47+00:00",
   "generator": "scripts/build_aliases.py",
   "global_warnings": [
     "DNS-resolved addresses may be shared by unrelated services and can vary by resolver, geography and time.",
@@ -100,9 +100,9 @@
       "category": "social",
       "counts": {
         "domains": 10,
-        "ip_entries": 1386,
-        "ipv4": 596,
-        "ipv6": 790
+        "ip_entries": 1390,
+        "ipv4": 597,
+        "ipv6": 793
       },
       "dns_unresolved_domains": [
         "facebook.net",
@@ -149,9 +149,9 @@
       "category": "ai",
       "counts": {
         "domains": 13,
-        "ip_entries": 82,
-        "ipv4": 45,
-        "ipv6": 37
+        "ip_entries": 92,
+        "ipv4": 51,
+        "ipv6": 41
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -177,9 +177,9 @@
       "category": "social",
       "counts": {
         "domains": 4,
-        "ip_entries": 1383,
+        "ip_entries": 1382,
         "ipv4": 593,
-        "ipv6": 790
+        "ipv6": 789
       },
       "dns_unresolved_domains": [
         "cdninstagram.com"
@@ -225,9 +225,9 @@
       "category": "social",
       "counts": {
         "domains": 22,
-        "ip_entries": 1399,
-        "ipv4": 603,
-        "ipv6": 796
+        "ip_entries": 1402,
+        "ipv4": 604,
+        "ipv6": 798
       },
       "dns_unresolved_domains": [
         "cdninstagram.com",
@@ -365,9 +365,9 @@
       "category": "social",
       "counts": {
         "domains": 2,
-        "ip_entries": 1383,
+        "ip_entries": 1382,
         "ipv4": 593,
-        "ipv6": 790
+        "ipv6": 789
       },
       "dns_unresolved_domains": [],
       "ip_resolution": "configured upstream/static prefixes plus GitHub Actions runner DNS A/AAAA answers; DNS results are resolver- and time-dependent",
@@ -455,9 +455,9 @@
       "category": "social",
       "counts": {
         "domains": 4,
-        "ip_entries": 1382,
+        "ip_entries": 1383,
         "ipv4": 593,
-        "ipv6": 789
+        "ipv6": 790
       },
       "dns_unresolved_domains": [
         "whatsapp.biz"
